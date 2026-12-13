@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "D:/Siddhi/Temp/PROGRAM FILES/msys64/ucrt64/include",
+                "D:/Siddhi/Temp/PROGRAM FILES/msys64/ucrt64/include/SDL2",
+                "${workspaceFolder}/guilib/imgui",
+                "${workspaceFolder}/guilib/imgui/backends"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "D:\\Siddhi\\Temp\\PROGRAM FILES\\msys64\\ucrt64\\bin\\g++.exe",
+            "cStandard": "c17",
+            "cppStandard": "gnu++20",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}
