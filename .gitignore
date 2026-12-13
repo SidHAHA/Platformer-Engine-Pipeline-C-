@@ -1,5 +1,12 @@
+# Build output
 build/
 main.exe
-imgui.ini
 *.o
 *.d
+
+# ImGui settings
+imgui.ini
+
+# IDE / OS
+.DS_Store
+Thumbs.db
