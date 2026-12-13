@@ -1,0 +1,12 @@
+# Build output
+build/
+main.exe
+*.o
+*.d
+
+# ImGui user settings
+imgui.ini
+
+# IDE / OS clutter
+.DS_Store
+Thumbs.db
