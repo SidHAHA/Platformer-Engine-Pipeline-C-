@@ -4,9 +4,9 @@ main.exe
 *.o
 *.d
 
-# ImGui user settings
+# ImGui settings
 imgui.ini
 
-# IDE / OS clutter
+# IDE / OS
 .DS_Store
 Thumbs.db
