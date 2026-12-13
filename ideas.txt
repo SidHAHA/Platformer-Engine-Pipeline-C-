@@ -1,0 +1,73 @@
+games i thought to recreate:
+    Spelunky Classic (X)
+        - fun to play gameplay looop
+        - easy to add additional content
+        X HARD to make the map generation for me .m.
+    
+    Minicraft
+        - easy as fuck to make
+        X not that fun to play after first death
+        X not very impressive to look at either
+
+    Super Mario World ~like
+        - good challenges
+        - fun
+        - can add additional stuff
+
+
+
+Super Mario World + Super Mario bros 2
+    - platformer physics
+    - simple enemy ai
+    - opportunity to make a level editor
+    - interesting physics with moving 
+    - slopes! maybe...
+    - just 3 levels
+    - 1 boss
+    - twist: pick things up and throw!
+    - add yoshi riding
+
+Level:
+    - make with Dear ImGUI
+    - every Level contains:
+        RoomSet - Set of Rooms (transitions)
+        TextureMap - An image which is a collection of all the tile sprites of the level
+        Colliders - To decide the shape of the solid blocks
+        Entities - List of entitites and where they appear, which includes:
+            Enemies, NPCs, Obstacles, Items, things like Pipes & Mystery Boxes
+    
+Level Editor Structure:
+    The whole program can basically be in 2 Modes:
+        Game Mode or Editor Mode
+    In Game Mode the game starts in the game
+    
+    The Editor Mode has the following appearance:
+        - The Window shows all the Rooms of the selected Level, in the places that they
+         connect in the level. This display would be called "Level Viewer"
+
+        - In the Level Viewer, you can move around with keyboard (or drag around with mouse
+         if no brush or tools is selected), use scroll wheel to zoom in or out, and most
+         importantly, draw and change tilesets, add colliders, place entities, select
+         entities to change properties, etc. The Entire Level Viewer would have a togglable
+         grid of 16x16 (the size of a tile, i call this number a "UNIT")
+
+        - There would be a imgui window for TileSets. In that window i can share filepath
+         for any tileset png, and select a tile or group of tiles (through selection)
+         to use them in my level viewer.
+        
+        - Another imgui window for Entities. It would be divided into categories of enemies,
+         interactables (pipes, spikes stuff, moving platforms, mystery boxes, etc), etc.
+
+        - Colliders (circles, lines, rectangles, triangles for slopes)
+
+        - now this ones very important, since im still kinda thinking about it, but
+         "PREFABS". Basically here it stores things in groups of elements. tbh the only use
+         i can think of for this rn is tiles. instead of having to first put a texturemap
+         and then give them colliders, here i can directly select the tile from the tileset
+         and it would have the appropriate collider shape and size, so i directly place it.
+         tbh i think this is more of a replacement to the TileSets i think. though the way
+         it would be used im thinking rn is that i would manually define the tiles sprite
+         and collider (in the editor), ONCE, and it would store it somewhere.
+         Maybe this would be called Tiles and not Prefabs? not sure yet. And the TileSet
+         might just be used for decoration stuff maybe? idk.. and the collider for extra
+         colliders apart from just for the tiles.. not sure. still thinking
